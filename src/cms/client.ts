@@ -280,7 +280,10 @@ export const cmsClient = {
     if (isSanityLive && sanityClient) {
       try {
         // Fetch pricing document (prefer published over draft to ensure consistency)
-        const query = `*[_type == "pricingConfig" && propertyId == $propertyId && !(_id in path("drafts.**"))][0] || *[_type == "pricingConfig" && propertyId == $propertyId][0] {
+        const query = `coalesce(
+          *[_type == "pricingConfig" && propertyId == $propertyId && !(_id in path("drafts.**"))][0],
+          *[_type == "pricingConfig" && propertyId == $propertyId][0]
+        ) {
           ...,
           "resolvedRates": seasonalRates[] {
             ...,
@@ -1047,7 +1050,10 @@ export const cmsClient = {
     const fallback = propertyId === 'bryn-bugeiliaid-bach' ? defaultBbbDetails : defaultPlasHafodDetails;
     if (isSanityLive && sanityClient) {
       try {
-        const query = `*[_type == "propertyDetails" && propertyId == $propertyId && !(_id in path("drafts.**"))][0] || *[_type == "propertyDetails" && propertyId == $propertyId][0] {
+        const query = `coalesce(
+          *[_type == "propertyDetails" && propertyId == $propertyId && !(_id in path("drafts.**"))][0],
+          *[_type == "propertyDetails" && propertyId == $propertyId][0]
+        ) {
           _id,
           propertyId,
           nameEn,
@@ -1104,7 +1110,10 @@ export const cmsClient = {
   ): Promise<PageContent | null> {
     if (isSanityLive && sanityClient) {
       try {
-        const query = `*[_type == "pageContent" && slug == $slug && !(_id in path("drafts.**"))][0] || *[_type == "pageContent" && slug == $slug][0] {
+        const query = `coalesce(
+          *[_type == "pageContent" && slug == $slug && !(_id in path("drafts.**"))][0],
+          *[_type == "pageContent" && slug == $slug][0]
+        ) {
           _id,
           slug,
           titleEn,
