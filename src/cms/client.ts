@@ -848,7 +848,7 @@ export const cmsClient = {
   async getHeroSlides(isCymraeg: boolean = false): Promise<HeroSlide[]> {
     if (isSanityLive && sanityClient) {
       try {
-        const query = `*[_type == "heroSlide" && (!defined(active) || active == true)] | order(order asc, _createdAt asc) {
+        const query = `*[_type == "heroSlide" && !(_id in path("drafts.**")) && (!defined(active) || active == true)] | order(order asc, _createdAt asc) {
           "id": _id,
           title,
           "imageUrl": coalesce(image.asset->url, customImageUrl, ""),
