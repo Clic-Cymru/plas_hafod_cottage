@@ -95,7 +95,7 @@ export async function POST(request: Request) {
         : 'Plas Hafod Cottage';
 
     // Action 2: Trigger Resend Email API (Owner Alert + Guest Auto-Confirmation)
-    const emailResult = await sendBookingEmails(
+    await sendBookingEmails(
       {
         propertyTitle,
         guestName,

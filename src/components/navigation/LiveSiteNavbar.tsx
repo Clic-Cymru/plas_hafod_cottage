@@ -21,10 +21,6 @@ export function LiveSiteNavbar({ currentPath, isCymraeg = false, siteSettings }:
 
   // Determine current active route
   const effectivePath = currentPath || pathname || '/';
-  const isHomePage =
-    effectivePath === '/' ||
-    effectivePath === '/cy' ||
-    effectivePath === '/bwthyn-plas-hafod-cymraeg';
 
   // All pages start with a floating transparent header over the hero banner,
   // and smoothly turn into a solid sticky header when scrolled down.

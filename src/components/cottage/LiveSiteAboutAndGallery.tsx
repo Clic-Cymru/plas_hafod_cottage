@@ -16,7 +16,7 @@ import {
   Play,
   Pause,
 } from 'lucide-react';
-import { liveCarouselImages, CarouselSlide } from '@/data/carouselImages';
+import { liveCarouselImages } from '@/data/carouselImages';
 import { PropertyDetails } from '@/cms/types';
 
 interface AboutAndGalleryProps {
@@ -94,7 +94,7 @@ export function LiveSiteAboutAndGallery({ isCymraeg = false, galleryImages, prop
   useEffect(() => {
     if (!isAnimating) {
       const raf1 = requestAnimationFrame(() => {
-        const raf2 = requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
           setIsAnimating(true);
         });
       });

@@ -44,10 +44,6 @@ export function LiveSiteHero({
   const [promoVisible, setPromoVisible] = useState(showPopup);
   const position = siteSettings.offerPosition || 'center';
 
-  const bannerText = isCymraeg
-    ? (siteSettings.bannerAnnouncementCy || siteSettings.bannerAnnouncementEn)
-    : (siteSettings.bannerAnnouncementEn || siteSettings.bannerAnnouncementCy);
-
   // Allow Escape key to dismiss centered offer modal
   useEffect(() => {
     if (!promoVisible) return;

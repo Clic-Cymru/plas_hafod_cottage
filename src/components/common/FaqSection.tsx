@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { ChevronDown, MapPin, ShoppingBag, Mountain, Dog, Home, Compass, Car } from 'lucide-react';
-import { defaultFaqsEn, defaultFaqsCy, FaqEntry } from '@/data/faqs';
+import { defaultFaqsEn, defaultFaqsCy } from '@/data/faqs';
 
 function renderFaqIcon(iconType?: string) {
   switch (iconType) {

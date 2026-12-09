@@ -1,6 +1,5 @@
 import { Metadata } from 'next';
 import Image from 'next/image';
-import Link from 'next/link';
 import { LiveSiteNavbar } from '@/components/navigation/LiveSiteNavbar';
 import { LiveSiteFooter } from '@/components/navigation/LiveSiteFooter';
 import { SubpageHero } from '@/components/navigation/SubpageHero';
