@@ -112,20 +112,18 @@ export function LiveSiteNavbar({ currentPath, isCymraeg = false, siteSettings }:
           aria-label={isCymraeg ? 'Cynnig Arbennig' : 'Special Offer Announcement'}
           className="w-full bg-[#efda07] text-[#1c1c1c] border-b border-[#d8c504] shadow-sm py-2 px-3 sm:px-4 text-center select-none transition-all"
         >
-          <div className="max-w-7xl mx-auto flex items-center justify-center gap-2 sm:gap-3 flex-wrap font-architects text-xs sm:text-sm font-bold tracking-wide uppercase">
-            <span className="inline-block text-stone-900" aria-hidden="true">
+          <a
+            href={currentSettings.bannerLink || bookHref}
+            className="max-w-7xl mx-auto block font-architects text-[11px] sm:text-sm font-bold tracking-wide uppercase leading-snug hover:underline transition"
+          >
+            <span className="mr-1.5" aria-hidden="true">
               ✨
             </span>
-            <a
-              href={currentSettings.bannerLink || bookHref}
-              className="hover:underline flex items-center gap-2 transition"
-            >
-              <span>{bannerText}</span>
-              <span className="text-[11px] underline font-sans font-semibold tracking-normal normal-case text-stone-900/80 hover:text-stone-950">
-                {isCymraeg ? '(archebwch nawr →)' : '(book direct →)'}
-              </span>
-            </a>
-          </div>
+            <span>{bannerText}</span>{' '}
+            <span className="inline-block whitespace-nowrap text-[11px] underline font-sans font-semibold tracking-normal normal-case text-stone-900/85 hover:text-stone-950 ml-1">
+              {isCymraeg ? '(archebwch nawr →)' : '(book direct →)'}
+            </span>
+          </a>
         </aside>
       )}
 
