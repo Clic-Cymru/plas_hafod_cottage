@@ -229,13 +229,11 @@ function BookingDateInput({
                   }}
                   className={`h-8 w-8 mx-auto flex items-center justify-center rounded-lg font-mono text-xs transition ${
                     !inMonth
-                      ? 'text-stone-300 cursor-default'
+                      ? 'text-transparent pointer-events-none select-none'
                       : isSelected
                       ? 'bg-[#323149] text-[#efda07] font-bold shadow-sm'
-                      : occupied
+                      : occupied || isBeforeMin
                       ? 'bg-[#efda07] text-stone-900 font-semibold cursor-not-allowed'
-                      : isBeforeMin
-                      ? 'text-stone-300 cursor-not-allowed'
                       : 'text-stone-800 hover:bg-stone-100 font-medium'
                   }`}
                 >
@@ -415,11 +413,15 @@ export function LiveSiteBooking({
                 formatted >= checkIn &&
                 formatted <= checkOut);
 
+            if (!inMonth) {
+              return <div key={i} className="h-9 bg-stone-50/40 border border-stone-100/60" aria-hidden="true" />;
+            }
+
             return (
               <button
                 key={i}
                 type="button"
-                disabled={!inMonth || occupied || isPastOrToday || isTooShortForCheckout}
+                disabled={occupied || isPastOrToday || isTooShortForCheckout}
                 title={
                   isTooShortForCheckout
                     ? isCymraeg
@@ -428,7 +430,7 @@ export function LiveSiteBooking({
                     : undefined
                 }
                 onClick={() => {
-                  if (!inMonth || occupied || isPastOrToday || isTooShortForCheckout) return;
+                  if (occupied || isPastOrToday || isTooShortForCheckout) return;
                   if (!checkIn || (checkIn && checkOut)) {
                     setCheckIn(formatted);
                     setCheckOut('');
@@ -441,12 +443,10 @@ export function LiveSiteBooking({
                   }
                 }}
                 className={`h-9 flex items-center justify-center font-mono border border-stone-100 transition ${
-                  !inMonth
-                    ? 'text-stone-300 bg-stone-50 cursor-default'
-                    : occupied
+                  occupied || isPastOrToday
                     ? 'bg-[#efda07] text-stone-900 font-semibold cursor-not-allowed'
-                    : isPastOrToday || isTooShortForCheckout
-                    ? 'text-stone-300 bg-stone-50/60 cursor-not-allowed'
+                    : isTooShortForCheckout
+                    ? 'text-stone-400 bg-stone-100/70 cursor-not-allowed'
                     : isSelected
                     ? 'bg-[#99a0c1] text-white font-bold'
                     : 'text-stone-700 hover:bg-[#99a0c1]/20 cursor-pointer'
