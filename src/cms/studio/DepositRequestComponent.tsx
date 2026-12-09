@@ -665,15 +665,37 @@ Please quote reference "${computedRef}" with your transfer.`;
         </div>
 
         <div>
-          <span style={{ fontSize: '11px', color: '#854d0e', fontWeight: 700, textTransform: 'uppercase' }}>
+          <span
+            style={{
+              fontSize: '11px',
+              color: isConfirmed || isCompleted ? '#15803d' : '#854d0e',
+              fontWeight: 700,
+              textTransform: 'uppercase',
+            }}
+          >
             {isFullPaymentUpfront
-              ? 'Full Payment (< 60 Days)'
-              : `Deposit to Collect ${totalPrice > 0 && depositAmount > 0 ? (depositAmount === 200 ? '(Fixed £200)' : `(${Math.round((depositAmount / totalPrice) * 100)}%)`) : ''}`}
+              ? isCompleted
+                ? 'Full Payment Paid'
+                : 'Full Payment (< 60 Days)'
+              : `${isConfirmed || isCompleted ? 'Deposit Paid' : 'Deposit to Collect'} ${
+                  totalPrice > 0 && depositAmount > 0
+                    ? depositAmount === 200
+                      ? '(Fixed £200)'
+                      : `(${Math.round((depositAmount / totalPrice) * 100)}%)`
+                    : ''
+                }`}
           </span>
-          <div style={{ fontSize: '18px', fontWeight: 800, color: '#b45309', marginTop: '2px' }}>
+          <div
+            style={{
+              fontSize: '18px',
+              fontWeight: 800,
+              color: isConfirmed || isCompleted ? '#15803d' : '#b45309',
+              marginTop: '2px',
+            }}
+          >
             £{isFullPaymentUpfront ? (totalPrice || 0) : (depositAmount || 0)}
           </div>
-          <div style={{ fontSize: '12px', color: '#92400e' }}>
+          <div style={{ fontSize: '12px', color: isConfirmed || isCompleted ? '#166534' : '#92400e' }}>
             Ref: <strong style={{ color: '#0f172a' }}>{computedRef}</strong>
           </div>
         </div>
