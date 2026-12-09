@@ -199,37 +199,38 @@ export function LiveSiteAboutAndGallery({ isCymraeg = false, galleryImages, prop
               ) : isCymraeg ? (
                 <>
                   <p>
-                    Wedi’i adeiladu yn y 1800au, mae Plas Hafod wedi’i adnewyddu, ei ymestyn
-                    a’i ddodrefnu’n feddylgar i’n safon uchel arferol. Wedi’i leoli
-                    oddi ar y llwybr arferol gyda llawer o nodweddion gwreiddiol. Encil rhamantus a
-                    chlyd delfrydol ar gyfer cyplau sy’n chwilio am y dihangfa berffaith neu ar
-                    gyfer selogion cerdded/dringo neu deuluoedd/ffrindiau sy’n mwynhau ac yn
+                    Wedi’i adeiladu yn y 1800au, mae Bwthyn Plas Hafod yn fwthyn gwyliau 5 seren Croeso Cymru sy’n croesawu cŵn,
+                    wedi’i adnewyddu, ei ymestyn a’i ddodrefnu’n feddylgar i’n safon uchel arferol. Wedi’i leoli
+                    oddi ar y llwybr arferol gyda llawer o nodweddion gwreiddiol — gan gynnwys lle tân inglenook clyd gyda
+                    stôf goed a Wi-Fi cyflym — mae’n encil rhamantus a chlyd delfrydol ar gyfer cyplau sy’n chwilio am y
+                    dihangfa berffaith, neu ar gyfer selogion cerdded a dringo, teuluoedd a ffrindiau sy’n mwynhau ac yn
                     gwerthfawrogi bywyd gwyllt a ffyrdd o fyw gwledig.
                   </p>
                   <p>
                     Wedi’i leoli ar ymyl Parc Cenedlaethol Eryri, gyda llwybr cerdded Crib Nantlle
-                    ychydig lathenni o’n mynedfa â gatiau, ym mhentref heddychlon Nebo uwchben
-                    Dyffryn Nantlle, mae’r Bwthyn hwn yn mwynhau golygfeydd ysblennydd a
+                    ychydig lathenni o’n mynedfa â gatiau ym mhentref heddychlon Nebo ger Pen-y-groes uwchben
+                    Dyffryn Nantlle, mae’r bwthyn hunan-ddarpar hwn yn mwynhau golygfeydd ysblennydd a
                     bythgofiadwy o fryniau a mynyddoedd mawreddog Gogledd Cymru, cefn gwlad garw,
-                    arfordiroedd euraidd, Ynys Môn ac ar ddiwrnodau clir gellir gweld hyd yn oed
+                    arfordiroedd euraidd, Bae Caernarfon, Ynys Môn, ac ar ddiwrnodau clir gellir gweld hyd yn oed
                     Mynyddoedd Wicklow mawreddog Iwerddon ar y gorwel.
                   </p>
                 </>
               ) : (
                 <>
                   <p>
-                    Built in 1800’s Plas Hafod has been carefully and thoughtfully renovated,
-                    extended and furnished to our usual high standard. Situated off the beaten
-                    track with many original features. Ideal romantic and cosy retreat for couples
-                    looking for the perfect getaway break or for walking/climbing enthusiasts or
-                    families/friends whom enjoy and appreciate wildlife and rural lifestyles.
+                    Built in the 1800’s, Plas Hafod Cottage is a 5-star Visit Wales accredited, dog-friendly
+                    holiday cottage that has been carefully and thoughtfully renovated, extended and furnished to our
+                    usual high standard. Situated off the beaten track with many original features — including a cosy
+                    inglenook fireplace with wood burner alongside superfast Wi-Fi — it is an ideal romantic and cosy
+                    retreat for couples looking for the perfect getaway break, or for walking and climbing enthusiasts,
+                    families, and friends who enjoy and appreciate wildlife and rural lifestyles.
                   </p>
                   <p>
-                    Situated on the edge of the Snowdonia National Park, with the walkway of the
-                    Nantlle Ridge just yards from our gated entrance, in the peaceful hamlet of Nebo
-                    above the Nantlle Valleys, this Cottage enjoying spectacular and unforgettable
+                    Situated on the edge of Eryri (Snowdonia National Park), with the walkway of the
+                    Nantlle Ridge just yards from our gated entrance in the peaceful hamlet of Nebo near Penygroes
+                    above Dyffryn Nantlle, this self-catering cottage enjoys spectacular and unforgettable
                     views of the North Wales hills and magnificent mountains, rugged countryside,
-                    golden coastlines, the Isle of Anglesey and on clear days even the majestic
+                    golden coastlines, Caernarfon Bay, the Isle of Anglesey, and on clear days even the majestic
                     Wicklow Mountains of Ireland can be seen on the horizon.
                   </p>
                 </>
