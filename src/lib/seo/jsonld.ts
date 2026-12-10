@@ -34,6 +34,8 @@ export function generateCottageJsonLd({ locale, siteUrl = SITE_URL }: CottageJso
     '@context': 'https://schema.org',
     '@type': ['LodgingBusiness', 'BedAndBreakfast', 'VacationRental'],
     '@id': `${siteUrl}/#lodging`,
+    identifier: 'plas-hafod-cottage-nebo',
+    additionalType: 'https://schema.org/House',
     name,
     description,
     url: `${siteUrl}${isWelsh ? '/cy' : ''}`,
@@ -54,6 +56,10 @@ export function generateCottageJsonLd({ locale, siteUrl = SITE_URL }: CottageJso
       `${siteUrl}/images/wp/bbb-hero-bg.jpg`,
       `${siteUrl}/images/wp/hero-slide-1.jpg`,
       `${siteUrl}/images/wp/snowdon.jpg`,
+      `${siteUrl}/images/wp/plas-hafod-welcome.jpg`,
+      `${siteUrl}/images/wp/bbb-slide-1.jpg`,
+      `${siteUrl}/images/wp/bbb-slide-2.jpg`,
+      `${siteUrl}/images/wp/bbb-slide-4.jpg`,
     ],
     address: COTTAGE_ADDRESS,
     geo: {
@@ -112,31 +118,57 @@ export function generateCottageJsonLd({ locale, siteUrl = SITE_URL }: CottageJso
     containsPlace: [
       {
         '@type': 'Accommodation',
+        additionalType: 'https://schema.org/House',
         name: isWelsh ? 'Bwthyn Plas Hafod' : 'Plas Hafod Cottage',
         description: isWelsh
           ? 'Bwthyn hanesyddol o\'r 18fed ganrif gyda lle tân agored, golygfeydd panoramig o\'r môr a\'r mynyddoedd, croeso i gŵn, cysgu 4.'
           : 'Historic 18th-century stone holiday cottage with inglenook wood fireplace, panoramic sea & mountain views, dog friendly, sleeps 4.',
         occupancy: {
           '@type': 'QuantitativeValue',
+          value: 4,
           maxValue: 4,
         },
         numberOfBedrooms: 2,
         numberOfBathroomsTotal: 1,
+        bed: {
+          '@type': 'BedDetails',
+          numberOfBeds: 2,
+          typeOfBed: 'Double',
+        },
+        amenityFeature: [
+          { '@type': 'LocationFeatureSpecification', name: 'Inglenook Wood Fireplace / Log Burner', value: true },
+          { '@type': 'LocationFeatureSpecification', name: 'Dog Friendly', value: true },
+          { '@type': 'LocationFeatureSpecification', name: 'Superfast Wi-Fi', value: true },
+          { '@type': 'LocationFeatureSpecification', name: 'Free Onsite Parking', value: true },
+        ],
         petsAllowed: true,
         url: `${siteUrl}${isWelsh ? '/cy' : ''}`,
       },
       {
         '@type': 'Accommodation',
+        additionalType: 'https://schema.org/House',
         name: 'Bryn Bugeiliaid Bach',
         description: isWelsh
           ? 'Llety moethus hunangynhwysol gyda 2 ystafell wely ddwbl, cegin arddull galley, ac yn cysgu 4, gyda llosgwr coed, ystafell wydr, a gwres o dan y llawr yn edrych dros Ddyffryn Nantlle.'
           : 'Luxury self-contained annexe overlooking Dyffryn Nantlle with 2 double bedrooms, galley style kitchen, sleeps 4, cozy log burner, conservatory, and underfloor heating.',
         occupancy: {
           '@type': 'QuantitativeValue',
+          value: 4,
           maxValue: 4,
         },
         numberOfBedrooms: 2,
         numberOfBathroomsTotal: 1,
+        bed: {
+          '@type': 'BedDetails',
+          numberOfBeds: 2,
+          typeOfBed: 'Double',
+        },
+        amenityFeature: [
+          { '@type': 'LocationFeatureSpecification', name: 'Galley Style Kitchen', value: true },
+          { '@type': 'LocationFeatureSpecification', name: 'Glass Conservatory', value: true },
+          { '@type': 'LocationFeatureSpecification', name: 'Underfloor Heating & Log Burner', value: true },
+          { '@type': 'LocationFeatureSpecification', name: 'Free Onsite Parking', value: true },
+        ],
         petsAllowed: false,
         url: `${siteUrl}${isWelsh ? '/cy/bryn-bugeiliaid-bach' : '/bryn-bugeiliaid-bach'}`,
       },

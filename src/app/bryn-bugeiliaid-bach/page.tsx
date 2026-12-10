@@ -70,10 +70,22 @@ export default async function BrynBugeiliaidBachPage() {
   const bbbJsonLd = {
     '@context': 'https://schema.org',
     '@type': ['Accommodation', 'VacationRental'],
+    identifier: 'bryn-bugeiliaid-bach-nebo',
+    additionalType: 'https://schema.org/House',
     name: 'Bryn Bugeiliaid Bach',
     description:
       'Peaceful 5-star Visit Wales annexe in Nebo near Penygroes overlooking Dyffryn Nantlle. Log burner, conservatory, underfloor heating, breathtaking Snowdonia views.',
     url: `${SITE_URL}/bryn-bugeiliaid-bach`,
+    image: [
+      `${SITE_URL}/images/wp/bbb-hero-bg.jpg`,
+      `${SITE_URL}/images/wp/bbb-slide-1.jpg`,
+      `${SITE_URL}/images/wp/bbb-slide-2.jpg`,
+      `${SITE_URL}/images/wp/bbb-slide-3.jpg`,
+      `${SITE_URL}/images/wp/bbb-slide-4.jpg`,
+      `${SITE_URL}/images/wp/bbb/bbb-01.jpg`,
+      `${SITE_URL}/images/wp/bbb/bbb-05.jpg`,
+      `${SITE_URL}/images/wp/bbb/bbb-07.jpg`,
+    ],
     address: COTTAGE_ADDRESS,
     geo: {
       '@type': 'GeoCoordinates',
@@ -82,10 +94,16 @@ export default async function BrynBugeiliaidBachPage() {
     },
     occupancy: {
       '@type': 'QuantitativeValue',
+      value: 4,
       maxValue: 4,
     },
     numberOfBedrooms: 2,
     numberOfBathroomsTotal: 1,
+    bed: {
+      '@type': 'BedDetails',
+      numberOfBeds: 2,
+      typeOfBed: 'Double',
+    },
     petsAllowed: false,
     smokingAllowed: false,
     starRating: {
