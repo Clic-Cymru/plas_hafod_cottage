@@ -53,6 +53,9 @@ export default function RootLayout({
       lang="en-GB"
       className={`${architectsDaughter.variable} ${montserrat.variable} ${roboto.variable} scroll-smooth`}
     >
+      <head>
+        <link rel="preconnect" href="https://cdn.sanity.io" crossOrigin="anonymous" />
+      </head>
       <body className={`min-h-screen bg-[#fcfcfd] text-[#333333] antialiased font-sans ${montserrat.className}`}>
         <HtmlLangSync />
         {children}

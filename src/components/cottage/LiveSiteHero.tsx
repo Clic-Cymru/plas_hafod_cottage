@@ -133,6 +133,7 @@ export function LiveSiteHero({
                     src={slide.src}
                     alt={slide.alt}
                     fill
+                    unoptimized={slide.src.startsWith('https://cdn.sanity.io/')}
                     priority={index === 0}
                     fetchPriority={index === 0 ? 'high' : 'auto'}
                     loading={index === 0 ? 'eager' : 'lazy'}

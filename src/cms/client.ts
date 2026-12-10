@@ -19,6 +19,12 @@ import { sanityClient, isSanityLive } from './sanity.client';
 import { defaultAttractions } from '@/data/defaultAttractions';
 import { defaultAccreditations } from '@/data/defaultAccreditations';
 
+function optimizeSanityImageUrl(url: string, width = 1600, quality = 78): string {
+  if (!url || !url.startsWith('https://cdn.sanity.io/')) return url;
+  if (url.includes('?')) return url;
+  return `${url}?auto=format&fit=max&w=${width}&q=${quality}`;
+}
+
 
 const sharedLiveSeasons = [
   {
@@ -865,7 +871,7 @@ export const cmsClient = {
           return data.map((slide: any) => ({
             id: slide.id,
             title: slide.title,
-            imageUrl: slide.imageUrl || '/images/wp/hero-slide-1.jpg',
+            imageUrl: optimizeSanityImageUrl(slide.imageUrl || '/images/wp/hero-slide-1.jpg', 1600, 78),
             altEn: isCymraeg ? (slide.altCy || slide.altEn) : slide.altEn,
             altCy: slide.altCy,
             order: slide.order,
