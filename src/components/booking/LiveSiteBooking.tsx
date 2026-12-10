@@ -370,9 +370,9 @@ export function LiveSiteBooking({
 
     return (
       <div className="flex-1 min-w-[260px] p-2">
-        <h4 className="text-center font-architects text-lg font-bold text-stone-900 mb-3 capitalize">
+        <h3 className="text-center font-architects text-lg font-bold text-stone-900 mb-3 capitalize">
           {format(monthDate, 'MMMM yyyy', isCymraeg ? { locale: cy } : undefined)}
-        </h4>
+        </h3>
         <div className="grid grid-cols-7 gap-1 text-center text-xs font-semibold text-stone-500 mb-2 font-sans">
           {isCymraeg ? (
             <>
@@ -588,10 +588,14 @@ export function LiveSiteBooking({
             />
 
             <div>
-              <label className="block text-xs font-bold text-stone-700 uppercase tracking-wider font-sans mb-1">
+              <label
+                htmlFor={`${propertyId}-adults`}
+                className="block text-xs font-bold text-stone-700 uppercase tracking-wider font-sans mb-1"
+              >
                 {isCymraeg ? 'Oedolion' : 'Adults'}
               </label>
               <select
+                id={`${propertyId}-adults`}
                 value={adults}
                 onChange={(e) => setAdults(Number(e.target.value))}
                 className="w-full bg-white border border-stone-300 rounded-lg px-3 py-2 text-stone-800 text-sm focus:outline-none focus:border-[#99a0c1]"
@@ -607,10 +611,14 @@ export function LiveSiteBooking({
             {/* Dogs Selection (Dogs allowed at Plas Hafod, strictly no dogs at BBB) */}
             {!isBBB ? (
               <div>
-                <label className="block text-xs font-bold text-stone-700 uppercase tracking-wider font-sans mb-1">
+                <label
+                  htmlFor={`${propertyId}-pets`}
+                  className="block text-xs font-bold text-stone-700 uppercase tracking-wider font-sans mb-1"
+                >
                   {isCymraeg ? 'Cŵn' : 'Dogs'}
                 </label>
                 <select
+                  id={`${propertyId}-pets`}
                   value={pets}
                   onChange={(e) => setPets(Number(e.target.value))}
                   className="w-full bg-white border border-stone-300 rounded-lg px-3 py-2 text-stone-800 text-sm focus:outline-none focus:border-[#99a0c1]"

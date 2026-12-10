@@ -157,7 +157,6 @@ export function LiveSiteAboutAndGallery({ isCymraeg = false, galleryImages, prop
                     : 'Plas Hafod Cottage - Traditional Welsh Stone Holiday Cottage'
                 }
                 fill
-                priority
                 sizes="(max-width: 768px) 100vw, 420px"
                 className="object-cover"
               />

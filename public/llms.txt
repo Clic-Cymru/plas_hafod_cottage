@@ -2,8 +2,6 @@
 
 > 5-Star Visit Wales accredited luxury self-catering holiday cottages in Nebo, near Penygroes, Eryri (Snowdonia National Park), North Wales.
 
-- Website (English): https://plashafodcottage.co.uk
-- Website (Welsh / Cymraeg): https://plashafodcottage.co.uk/cy
 - Address: Plas Hafod, Nebo, Penygroes, Caernarfon, Gwynedd, LL54 6EB, United Kingdom
 - Car Park What3Words: ///hunt.suddenly.hence
 - Hosts: Siwsan & Neil
@@ -11,35 +9,18 @@
 - Mobile: 07785 522890 (Neil) / 07748 635273 (Siwsan)
 - Check-in: 15:00 | Check-out: 10:00
 
-## Properties
+## Main Pages
 
-### 1. Plas Hafod Cottage (Bwthyn Plas Hafod)
-- URL: https://plashafodcottage.co.uk (Welsh: https://plashafodcottage.co.uk/cy)
-- Type: 18th-century traditional Welsh stone holiday cottage
-- Capacity: Sleeps 4 (2 bedrooms, 1 bathroom)
-- Pets: Dog-friendly (up to 2 well-behaved dogs welcome; enclosed garden)
-- Key Features: Inglenook fireplace with wood burner, panoramic mountain and sea views across Caernarfon Bay and Anglesey (and the Wicklow Mountains on clear days), superfast Wi-Fi, private parking
-- Minimum Stay: 3 nights (default)
+- [Plas Hafod Cottage (English)](https://plashafodcottage.co.uk): 18th-century traditional Welsh stone holiday cottage, sleeps 4 (2 bedrooms, 1 bathroom), dog-friendly (up to 2 well-behaved dogs), inglenook fireplace with wood burner, panoramic views across Caernarfon Bay and Anglesey, 3-night minimum stay.
+- [Bwthyn Plas Hafod (Welsh / Cymraeg)](https://plashafodcottage.co.uk/cy): Full Welsh-language homepage and direct booking engine for Plas Hafod Cottage.
+- [Bryn Bugeiliaid Bach (English)](https://plashafodcottage.co.uk/bryn-bugeiliaid-bach): Self-contained luxury cottage annexe, sleeps 4 (2 double bedrooms, 1 spacious shower room), galley style kitchen with dining area for 4, log burner, glass conservatory, underfloor heating, fire pit garden, strictly no dogs, 2-night minimum stay.
+- [Bryn Bugeiliaid Bach (Welsh / Cymraeg)](https://plashafodcottage.co.uk/cy/bryn-bugeiliaid-bach): Full Welsh-language page and direct booking engine for Bryn Bugeiliaid Bach.
 
-### 2. Bryn Bugeiliaid Bach
-- URL: https://plashafodcottage.co.uk/bryn-bugeiliaid-bach (Welsh: https://plashafodcottage.co.uk/cy/bryn-bugeiliaid-bach)
-- Type: Self-contained luxury cottage annexe
-- Capacity: Sleeps 4 (2 double bedrooms, 1 spacious shower room)
-- Pets: Strictly no dogs / pet-free
-- Key Features: Galley style kitchen with dining area for 4, cozy log burner, glass conservatory with panoramic Snowdonia and coastal views, ground-floor underfloor heating, slated and grassed garden with fire pit, private parking
-- Minimum Stay: 2 nights (default)
+## Booking & Guest Information
 
-## Direct Booking & Rates
-- Book Direct: https://plashafodcottage.co.uk/#book and https://plashafodcottage.co.uk/bryn-bugeiliaid-bach#book
-- Direct Booking Benefit: Best price guaranteed with no third-party OTA service fees.
-- Payment Workflow: Instant live availability check and quote calculation; £200 deposit (or full payment if booked within 60 days of arrival) via BACS bank transfer.
-
-## Location, Walks & Local Area
-- Local Area Guide: https://plashafodcottage.co.uk/local-area (Welsh: https://plashafodcottage.co.uk/cy/local-area)
-- Nantlle Ridge: Walking trail starts yards from the private gated entrance in Nebo.
-- Yr Wyddfa (Mount Snowdon): Rhyd Ddu and Snowdon Ranger paths are 15–20 minutes by car; Llanberis is ~25 minutes.
-- Coast & Beaches: Dinas Dinlle beach is ~15 minutes (7 miles) away; Caernarfon Castle is ~8 miles north.
-- Nearest Village: Penygroes (~2.5 miles / 5 minutes) with Co-op supermarket, butcher, pharmacy, and takeaways.
-- Reviews & Accreditations: https://plashafodcottage.co.uk/reviews
-- Contact & Map: https://plashafodcottage.co.uk/contact
-- Terms & Conditions: https://plashafodcottage.co.uk/terms
+- [Book Direct — Plas Hafod Cottage](https://plashafodcottage.co.uk/#book): Live availability calendar, instant quote calculation, best price guaranteed with no OTA service fees, £200 BACS deposit (or full payment if within 60 days).
+- [Book Direct — Bryn Bugeiliaid Bach](https://plashafodcottage.co.uk/bryn-bugeiliaid-bach#book): Live availability calendar and direct booking for Bryn Bugeiliaid Bach.
+- [Local Area & Walks Guide](https://plashafodcottage.co.uk/local-area): Nantlle Ridge trail from the gated entrance, Yr Wyddfa (Snowdon) paths (15–20 mins), Dinas Dinlle beach (15 mins), Caernarfon Castle (8 miles), Penygroes amenities (2.5 miles).
+- [Guest Reviews & Accreditations](https://plashafodcottage.co.uk/reviews): 5-Star Visit Wales grading, Booking.com Traveller Review Awards, Airbnb Superhost, and handwritten guestbook.
+- [Contact & Location](https://plashafodcottage.co.uk/contact): Direct enquiry form, mobile contact numbers, interactive map, and car park What3Words (`///hunt.suddenly.hence`).
+- [Terms & Conditions](https://plashafodcottage.co.uk/terms): Deposit schedule, cancellation policy, check-in/out times, and pet policy.

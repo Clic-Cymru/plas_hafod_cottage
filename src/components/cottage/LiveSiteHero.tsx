@@ -133,8 +133,9 @@ export function LiveSiteHero({
                     src={slide.src}
                     alt={slide.alt}
                     fill
-                    priority
-                    loading="eager"
+                    priority={index === 0}
+                    fetchPriority={index === 0 ? 'high' : 'auto'}
+                    loading={index === 0 ? 'eager' : 'lazy'}
                     sizes="100vw"
                     className="object-cover object-center"
                   />
@@ -149,6 +150,11 @@ export function LiveSiteHero({
 
         {/* Main Content & Center Watermark Logo */}
         <div className={`relative z-20 flex-1 min-h-0 flex flex-col items-center justify-center px-4 pb-3 text-center ${showBanner ? 'pt-24 sm:pt-28' : 'pt-16 sm:pt-20'}`}>
+          <h1 className="sr-only">
+            {isCymraeg
+              ? 'Bwthyn Plas Hafod — Bwthyn Gwyliau 5 Seren yn Nebo, Eryri'
+              : 'Plas Hafod Cottage — 5-Star Luxury Holiday Cottage in Nebo, Snowdonia'}
+          </h1>
           {/* Bigger White Watermark Logo */}
           <div className="relative w-full max-w-[680px] sm:max-w-[800px] md:max-w-[900px] lg:max-w-[960px] h-[290px] sm:h-[345px] md:h-[385px] lg:h-[405px] select-none pointer-events-none drop-shadow-2xl">
             <Image

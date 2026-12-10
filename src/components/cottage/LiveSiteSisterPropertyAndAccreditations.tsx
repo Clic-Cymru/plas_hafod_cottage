@@ -140,7 +140,6 @@ export function LiveSiteSisterPropertyAndAccreditations({
                     src={s.src}
                     alt={s.alt}
                     fill
-                    priority={idx === 0}
                     sizes="(max-width: 768px) 100vw, 540px"
                     className="object-cover"
                   />
@@ -168,16 +167,21 @@ export function LiveSiteSisterPropertyAndAccreditations({
               </div>
 
               {/* Slider Dots */}
-              <div className="absolute bottom-2 inset-x-0 z-20 flex justify-center gap-2 pb-0.5">
+              <div className="absolute bottom-1.5 inset-x-0 z-20 flex justify-center gap-1">
                 {slides.map((_, idx) => (
                   <button
                     key={idx}
+                    type="button"
                     onClick={() => setActiveSlide(idx)}
                     aria-label={`Slide ${idx + 1}`}
-                    className={`w-2.5 h-2.5 rounded-full transition-all ${
-                      idx === activeSlide ? 'bg-white scale-110 shadow' : 'bg-white/60 hover:bg-white/80'
-                    }`}
-                  />
+                    className="p-1.5 flex items-center justify-center"
+                  >
+                    <span
+                      className={`w-2.5 h-2.5 rounded-full transition-all block ${
+                        idx === activeSlide ? 'bg-white scale-110 shadow' : 'bg-white/60 hover:bg-white/80'
+                      }`}
+                    />
+                  </button>
                 ))}
               </div>
             </div>
@@ -201,7 +205,6 @@ export function LiveSiteSisterPropertyAndAccreditations({
                 src={isBBBPage ? '/images/wp/logo-color.png' : '/images/wp/bbb-logo-transparent.png'}
                 alt={isBBBPage ? 'Plas Hafod Cottage Logo' : 'Bryn Bugeiliaid Bach Logo'}
                 fill
-                priority
                 sizes="(max-width: 768px) 380px, 460px"
                 className="object-contain"
               />
@@ -282,7 +285,7 @@ export function LiveSiteSisterPropertyAndAccreditations({
 
         {/* 3-Column Grid of Prominent Cards matching BBB */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {displayAwards.map((award, index) => (
+          {displayAwards.map((award) => (
             <div
               key={award.id}
               className="bg-[#fbfbfd] rounded-3xl p-6 sm:p-8 border border-stone-200/90 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col items-center text-center group hover:-translate-y-1 relative"
@@ -337,7 +340,7 @@ export function LiveSiteSisterPropertyAndAccreditations({
                     src={award.imageUrl}
                     alt={award.title}
                     fill
-                    loading={index < 6 ? 'eager' : 'lazy'}
+                    loading="lazy"
                     className="object-contain p-2 group-hover:scale-105 transition-transform duration-300"
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   />
