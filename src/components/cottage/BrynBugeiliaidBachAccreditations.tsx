@@ -117,7 +117,7 @@ export function BrynBugeiliaidBachAccreditations({ isCymraeg = false, accreditat
             style={{ fontFamily: "'Architects Daughter', cursive, sans-serif" }}
           >
             {isCymraeg ? (
-              <>ACHREDITATIONAU AC <span className="text-[#99A0C1]">ANRHYDEDDAU</span></>
+              <>EIN <span className="text-[#99A0C1]">ACHREDIADAU A PHARTNERIAETHAU</span></>
             ) : (
               <>ACCREDITATIONS &amp; <span className="text-[#99A0C1]">RECOGNITION</span></>
             )}

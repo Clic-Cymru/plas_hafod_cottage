@@ -38,7 +38,15 @@ export function generateCottageJsonLd({ locale, siteUrl = SITE_URL }: CottageJso
     description,
     url: `${siteUrl}${isWelsh ? '/cy' : ''}`,
     telephone: '+44 7748 635273',
-    priceRange: '££',
+    priceRange: '£140–£250 per night',
+    sameAs: [
+      'https://www.facebook.com/bwthynplashafodcottage/',
+      'https://www.instagram.com/plashafodcottage/',
+      'https://www.airbnb.co.uk/rooms/42292483',
+      'https://www.booking.com/hotel/gb/bwthyn-plas-hafod-cottage.en-gb.html',
+      'https://www.vrbo.com/en-gb/p6918842',
+      'https://share.google/VnIWXoTgiAkRykMjx',
+    ],
     currenciesAccepted: 'GBP',
     paymentAccepted: 'Credit Card, Debit Card, Bank Transfer',
     image: [
