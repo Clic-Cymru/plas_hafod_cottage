@@ -33,7 +33,8 @@ export const metadata: Metadata = {
   description:
     'Experience 5-star Visit Wales holiday cottages in Nebo near Penygroes, Snowdonia / Parc Cenedlaethol Eryri. Panoramic mountain and sea views, dog friendly.',
   icons: {
-    icon: '/images/wp/logo-color.png',
+    icon: '/images/favicon.png',
+    apple: '/images/favicon.png',
   },
   openGraph: {
     siteName: 'Plas Hafod Cottage & Bryn Bugeiliaid Bach',
