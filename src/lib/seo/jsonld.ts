@@ -106,14 +106,14 @@ export function generateCottageJsonLd({ locale, siteUrl = SITE_URL }: CottageJso
         '@type': 'Accommodation',
         name: isWelsh ? 'Bwthyn Plas Hafod' : 'Plas Hafod Cottage',
         description: isWelsh
-          ? 'Bwthyn hanesyddol o\'r 18fed ganrif gyda lle tân agored, golygfeydd panoramig o\'r môr a\'r mynyddoedd, croeso i gŵn, cysgu 4-6.'
-          : 'Historic 18th-century stone holiday cottage with inglenook wood fireplace, panoramic sea & mountain views, dog friendly, sleeps 4-6.',
+          ? 'Bwthyn hanesyddol o\'r 18fed ganrif gyda lle tân agored, golygfeydd panoramig o\'r môr a\'r mynyddoedd, croeso i gŵn, cysgu 4.'
+          : 'Historic 18th-century stone holiday cottage with inglenook wood fireplace, panoramic sea & mountain views, dog friendly, sleeps 4.',
         occupancy: {
           '@type': 'QuantitativeValue',
-          maxValue: 6,
+          maxValue: 4,
         },
         numberOfBedrooms: 2,
-        numberOfBathroomsTotal: 2,
+        numberOfBathroomsTotal: 1,
         petsAllowed: true,
         url: `${siteUrl}${isWelsh ? '/cy' : ''}`,
       },
