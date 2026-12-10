@@ -71,7 +71,7 @@ export default async function BrynBugeiliaidBachPage() {
     '@context': 'https://schema.org',
     '@type': ['Accommodation', 'VacationRental'],
     identifier: 'bryn-bugeiliaid-bach-nebo',
-    additionalType: 'https://schema.org/House',
+    additionalType: 'Cottage',
     name: 'Bryn Bugeiliaid Bach',
     description:
       'Peaceful 5-star Visit Wales annexe in Nebo near Penygroes overlooking Dyffryn Nantlle. Log burner, conservatory, underfloor heating, breathtaking Snowdonia views.',

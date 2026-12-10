@@ -71,7 +71,7 @@ export default async function WelshBrynBugeiliaidBachPage() {
     '@context': 'https://schema.org',
     '@type': ['Accommodation', 'VacationRental'],
     identifier: 'bryn-bugeiliaid-bach-nebo',
-    additionalType: 'https://schema.org/House',
+    additionalType: 'Cottage',
     name: 'Bryn Bugeiliaid Bach',
     description:
       'Llety gwyliau moethus 5 seren Croeso Cymru yn Nebo ger Penygroes yn edrych dros Ddyffryn Nantlle. Llosgwr coed, ystafell wydr, gwres dan lawr, golygfeydd godidog o Eryri.',
